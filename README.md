@@ -2,7 +2,7 @@
 
 Hello!
 
-My name is Duncan Payne, and I'm a software engineer and multi-media artist based out of Oklahoma City, Oklahoma.
+My name is Duncan Payne, and I'm a software engineer based out of Oklahoma City, Oklahoma.
 
 # Technologies
 
